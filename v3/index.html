@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aziz Hussain, full-stack developer</title>
+<meta name="description" content="Aziz Hussain builds real-time web apps with React, Node.js and MongoDB. B.Tech student at NIT Silchar, looking for a software developer role.">
+<meta property="og:title" content="Aziz Hussain, full-stack developer">
+<meta property="og:description" content="Real-time web apps with React, Node.js and MongoDB. Looking for a software developer role.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iazizkind.github.io/v3/">
+<meta property="og:image" content="https://iazizkind.github.io/v3/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E5E8CE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23416343'/%3E%3Cpath d='M9 26 14 6h4l5 20h-4l-1-5h-4l-1 5zm5.700-8.5h2.600L16 11z' fill='%23E5E8CE'/%3E%3C/svg%3E">
+<link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: Anton; src: url(anton.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url(instrument-sans.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+
+/* Two colours, one portrait. He stands in the space between his first and last name. */
+:root {
+  --sage: #E5E8CE;
+  --green: #416343;
+  --ink: #1C2B1E;
+  --display: Anton, Impact, "Arial Narrow Bold", sans-serif;
+  --text: "Instrument Sans", system-ui, "Segoe UI", sans-serif;
+  --gutter: clamp(20px, 4vw, 64px);
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--sage); color: var(--ink); font: 17px/1.55 var(--text); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { max-width: 1440px; margin-inline: auto; padding-inline: var(--gutter); }
+
+/* Hero */
+.hero { overflow: hidden; }
+.hero .wrap { position: relative; }
+nav { display: flex; justify-content: flex-end; gap: 28px; padding-block: 24px; font-weight: 500; position: relative; z-index: 2; }
+nav a { text-decoration: none; padding-block: 4px; }
+nav a:hover { text-decoration: underline; }
+h1 {
+  --size: min(15.6vw, 238px);
+  font: 400 var(--size)/1 var(--display); color: var(--green); text-transform: uppercase;
+  display: flex; justify-content: space-between; margin-top: 28px;
+}
+.portrait { position: absolute; z-index: 1; bottom: 0; }
+.intro { max-width: 30em; }
+.intro p:first-child { font-size: clamp(22px, 2vw, 28px); line-height: 1.3; font-weight: 500; text-wrap: balance; }
+.intro p + p { margin-top: 12px; text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-top: 26px; }
+.btn { background: var(--green); color: var(--sage); text-decoration: none; font-weight: 600; padding: 13px 24px; border-radius: 99px; }
+.btn:hover { background: var(--ink); }
+
+@media (min-width: 861px) {
+  .hero .wrap { min-height: calc(min(15.6vw, 238px) + min(37vw, 560px)); }
+  .portrait { width: min(44vw, 630px); left: 37.6%; transform: translateX(-51%); }
+  .intro { margin-left: 62%; padding-block: 36px 72px; position: relative; z-index: 2; }
+}
+@media (max-width: 860px) {
+  h1 { --size: 27.5vw; flex-direction: column; line-height: 1.08; margin-top: 4px; }
+  .intro { margin-top: 24px; }
+  .portrait { position: static; width: min(100%, 460px); margin: 28px auto 0; }
+}
+
+/* Projects */
+.projects { background: var(--green); color: var(--sage); padding-block: clamp(64px, 8vw, 120px); }
+.project { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.project + .project { margin-top: clamp(72px, 9vw, 136px); }
+.project > a img { width: 100%; border-radius: 6px; }
+h2 { font: 400 clamp(44px, 5.2vw, 80px)/1.05 var(--display); text-transform: uppercase; }
+.project .lead { font-size: 20px; line-height: 1.45; margin-top: 16px; }
+.project ul { padding-left: 1.1em; margin-top: 18px; display: grid; gap: 8px; }
+.stack { margin-top: 20px; font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-top: 24px; }
+.projects .btn { background: var(--sage); color: var(--green); }
+.projects .btn:hover { background: #fff; }
+.note { margin-top: 56px; font-size: 15px; }
+@media (max-width: 860px) { .project { grid-template-columns: 1fr; } }
+
+/* Skills and education */
+.about { padding-block: clamp(64px, 8vw, 120px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px clamp(40px, 7vw, 112px); }
+.about h2, .contact h2 { color: var(--green); }
+dl { margin-top: 28px; display: grid; gap: 20px; }
+dt { font-weight: 600; color: var(--green); }
+dd { margin: 0; }
+.edu { list-style: none; padding: 0; margin-top: 28px; display: grid; gap: 20px; }
+.edu li { display: grid; grid-template-columns: 1fr auto; gap: 0 24px; }
+.edu b { font-weight: 600; color: var(--green); }
+.edu .mark { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+.edu span:nth-child(3) { grid-column: 1; }
+.edu .year { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
+
+/* Contact */
+.contact { padding-bottom: clamp(56px, 7vw, 104px); }
+.contact .mail { display: inline-block; margin-top: 16px; font-size: clamp(20px, 3.4vw, 44px); font-weight: 500; letter-spacing: -.02em; overflow-wrap: anywhere; }
+.contact .links { font-weight: 500; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .portrait { animation: rise .9s cubic-bezier(.2, .8, .2, 1) both; }
+  @keyframes rise { from { translate: 0 60px; } to { translate: 0 0; } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <h1 aria-label="Aziz Hussain"><span aria-hidden="true">Aziz</span><span aria-hidden="true">Hussain</span></h1>
+    <div class="intro">
+      <p>I build real-time web apps with React, Node.js and MongoDB.</p>
+      <p>B.Tech student at NIT Silchar, looking for a software developer role.</p>
+      <div class="actions"><a class="btn" href="mailto:iazizhussain2003@gmail.com">Email me</a><a href="https://github.com/iazizkind">GitHub</a><a href="https://www.linkedin.com/in/aziz-hussain-1a9310247">LinkedIn</a></div>
+    </div>
+    <img class="portrait" src="aziz.webp" width="800" height="864" alt="Aziz Hussain in a white shirt and black tie">
+  </div>
+</header>
+
+<main>
+  <section class="projects" id="projects" aria-label="Projects">
+    <div class="wrap">
+      <article class="project">
+        <a href="https://leetforcess.web.app/"><img src="leetforces.webp" width="1400" height="1050" alt="LeetForces: a problem on the left, a C++ solution in the editor, and passing tests below it"></a>
+        <div>
+          <h2>LeetForces</h2>
+          <p class="lead">A coding practice site. Write a solution in the browser, run it on sample tests, then submit it against hidden ones.</p>
+          <ul>
+            <li>JWT login in httpOnly cookies, with Redis revoking tokens on logout</li>
+            <li>A Gemini tutor that gives hints for the problem you have open</li>
+            <li>Admin tools for problems, test cases and editorial videos</li>
+          </ul>
+          <p class="stack">React, Express, MongoDB, Redis, Judge0</p>
+          <div class="links"><a class="btn" href="https://leetforcess.web.app/">Open LeetForces</a><a href="https://github.com/iazizkind/Leeforces-Finalized-Project">Read the code</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <a href="https://krikbuzz-live-apqn.onrender.com/"><img src="krikbuzz.webp" width="1400" height="1050" loading="lazy" alt="Krikbuzz Live: a run chase at 86 for 2, with ball-by-ball commentary under the score"></a>
+        <div>
+          <h2>Krikbuzz Live</h2>
+          <p class="lead">A live cricket match centre. Every ball streams to fans over WebSockets, and anyone who drops off catches up with no gaps.</p>
+          <ul>
+            <li>AI commentary and match Q&amp;A, with every number checked against the match data</li>
+            <li>Over-by-over predictions, a leaderboard, chat and wicket alerts</li>
+            <li>39 automated tests, and a 50-client load test on the live site with a 49 ms worst-case spread</li>
+          </ul>
+          <p class="stack">React, Node.js, WebSockets, MongoDB, Redis</p>
+          <div class="links"><a class="btn" href="https://krikbuzz-live-apqn.onrender.com/">Open Krikbuzz Live</a><a href="https://github.com/iazizkind/krikbuzz-live">Read the code</a></div>
+        </div>
+      </article>
+      <p class="note">Screens show sample data. Either app may take up to a minute to wake on the first visit.</p>
+    </div>
+  </section>
+
+  <div class="wrap about" id="about">
+    <section>
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Languages</dt><dd>JavaScript, C++, C, HTML, CSS</dd></div>
+        <div><dt>Frameworks and libraries</dt><dd>React, Redux Toolkit, Node.js, Express.js, Mongoose, Vite</dd></div>
+        <div><dt>Data and infrastructure</dt><dd>MongoDB Atlas, Redis, WebSockets, REST APIs, JWT, Render, Cloudinary</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub Actions, Vitest, Supertest, VS Code, Chrome DevTools</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <ul class="edu">
+        <li><b>B.Tech, Electronics and Communication</b><span class="mark">CGPA 7.79</span><span>National Institute of Technology, Silchar</span><span class="year">2024 to 2028</span></li>
+        <li><b>Higher Secondary Certificate</b><span class="mark">89%</span><span>Ajmal Senior Secondary School</span><span class="year">2022</span></li>
+        <li><b>Secondary School Certificate</b><span class="mark">88%</span><span>Shree Manta Shankardev Jatiya Vidyalaya</span><span class="year">2020</span></li>
+        <li><b>Python Bootcamp</b><span></span><span>Udemy, Dr. Angela Yu</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="wrap contact" id="contact">
+    <h2>Let’s talk</h2>
+    <a class="mail" href="mailto:iazizhussain2003@gmail.com">iazizhussain2003@gmail.com</a>
+    <div class="links"><a href="https://www.linkedin.com/in/aziz-hussain-1a9310247">LinkedIn</a><a href="https://github.com/iazizkind">GitHub</a><span>Biswanath, Assam, India</span></div>
+  </section>
+</main>
+</body>
+</html>
